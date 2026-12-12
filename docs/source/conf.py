@@ -181,9 +181,23 @@ def pdf_role(name, rawtext, text, lineno, inliner, options={}, content=[]):
     return [node], []
 
 
+def asset_role(name, rawtext, text, lineno, inliner, options={}, content=[]):
+    body = text.strip()
+    label, filename = body, body
+    if "<" in body and body.endswith(">"):
+        label, filename = body[:-1].split("<", 1)
+        label, filename = label.strip(), filename.strip()
+    depth = inliner.document.settings.env.docname.count("/")
+    href = ("../" * depth) + "_static/assets/" + filename.replace(" ", "%20")
+    node = nodes.reference(label, label, refuri=href, internal=False)
+    node["target"] = "_blank"
+    return [node], []
+
+
 def setup(app):
     app.add_role("combo", combined_class_role)
     app.add_role("pdf", pdf_role)
+    app.add_role("asset", asset_role)
     # app.add_css_file("")
     # app.add_css_file('https://cdn.jsdelivr.net/gh/Freenove/freenove-docs/docs/source/_static/css/custom.css')
 

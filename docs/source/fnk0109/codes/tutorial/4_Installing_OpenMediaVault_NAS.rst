@@ -158,7 +158,7 @@ After logging in, change the default password to prevent unauthorized access. Cl
     :class: image-border
 
 
-Next, add commonly used information widgets to the dashboard for real-time system monitoring. Click the |icon_user| icon in the upper-right corner, select "Dashboard", check the system information boxes you want to display, and click "Save" to confirm. (For configuration instructions, refer to `Dashboard Settings <Dashboard%20settings.png>`_.)
+Next, add commonly used information widgets to the dashboard for real-time system monitoring. Click the |icon_user| icon in the upper-right corner, select "Dashboard", check the system information boxes you want to display, and click "Save" to confirm. (For configuration instructions, refer to :asset:`Dashboard Settings <Dashboard settings.png>`.)
 
 
 .. image:: ../_static/imgs/4_Installing_OpenMediaVault_NAS/4_Installing_OpenMediaVault_NAS_11.png

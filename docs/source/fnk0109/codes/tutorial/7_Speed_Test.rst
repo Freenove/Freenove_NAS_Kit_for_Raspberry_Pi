@@ -119,7 +119,7 @@ After mounting all disk devices, run the following command to enter the PiBenchm
     :align: center
     :class: image-border
 
-Run the following command to test the HDD. (Note: Replace the **/srv/dev...** path in the command with the actual mount point you found in Section 7.2.1.)
+Run the following command to test the HDD. (Note: Replace the ``/srv/dev...`` path in the command with the actual mount point you found in Section 7.2.1.)
 
 
 .. code-block:: console
@@ -145,7 +145,7 @@ Test Results:
     :align: center
     :class: image-border
 
-Next, run the following command to test the SATA SSD. (Note: Replace the **/srv/dev...** path in the command with the actual mount point you found in Section 7.2.1.)
+Next, run the following command to test the SATA SSD. (Note: Replace the ``/srv/dev...`` path in the command with the actual mount point you found in Section 7.2.1.)
 
 
 .. code-block:: console
